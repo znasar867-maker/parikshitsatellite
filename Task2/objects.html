@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Objects</title>
+    </head>
+    <body>
+        <script>
+            const product1 = {
+                name:'basketball',
+                price: 2095
+            };
+            console.log(product1);
+            product1.price += 500 ;
+            console.log('Updated price =',product1.price);
+            product1['deliverytime'] = '3 days';
+            console.log(product1);
+            const product2 = {
+                name:'baseball',
+                price: 3000
+            };
+            function comparePrice(product1,product2)
+            {
+                if (product1.price >= product2.price)
+            {
+                console.log(product1);
+            }
+            else 
+            {
+                console.log(product2);
+            }
+            }
+            comparePrice(product1,product2);
+        </script>
+    </body>
+</html>
